@@ -1,0 +1,32 @@
+# Build
+/build/
+/dist/
+/target/
+*.class
+*.war
+*.jar
+!lib/**/*.jar
+
+# IDE
+.idea/
+.vscode/
+*.iml
+/nbproject/private/
+
+# Ambiente local
+.env
+application-local.properties
+
+# Logs e temporarios
+*.log
+logs/
+*.tmp
+*.bak
+
+# Dumps SQL legados ou locais
+banco*.sql
+Banco*.txt
+BANCO*.sql
+dump*.sql
+!schema.sql
+!data.sql

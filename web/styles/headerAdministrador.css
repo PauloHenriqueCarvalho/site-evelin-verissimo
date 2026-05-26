@@ -1,0 +1,34 @@
+/*
+To change this license header, choose License Headers in Project Properties.
+To change this template file, choose Tools | Templates
+and open the template in the editor.
+*/
+/* 
+    Created on : 01/05/2024, 19:24:54
+    Author     : paulo
+*/
+@import '~mdb-ui-kit/css/mdb.min.css';
+body {
+  background-color: #fbfbfb;
+};
+
+.btn-admin{
+    width: 200px;
+    height: 50px;
+    background-color: white;
+    border: 1px solid black;
+    border-radius: 20px
+}
+
+
+.row {
+    --bs-gutter-x: 1.5rem;
+    --bs-gutter-y: 0;
+    display: flex;
+    flex-wrap: wrap;
+    margin-top: calc(-1* var(--bs-gutter-y));
+    margin-right: calc(-.5* var(--bs-gutter-x));
+    margin-left: calc(-.5* var(--bs-gutter-x));
+    align-content: space-between;
+    justify-content: center;
+}
